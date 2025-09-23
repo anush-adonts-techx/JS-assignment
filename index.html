@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Counter & Form Validation</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+
+    <div>
+        <h2>Counter</h2>
+        <p>Current Count: <span id="counter-display">0</span></p>
+        <button id="increment-btn">Increment</button>
+        <button id="reset-btn">Reset</button>
+    </div>
+
+    <hr>
+
+    <div>
+        <h2>Form Validation</h2>
+        <form id="my-form">
+            <label for="my-input">Enter at least 3 characters:</label><br>
+            <input type="text" id="my-input" name="my-input"><br>
+            <button type="submit">Submit</button>
+        </form>
+        <p id="message-display"></p>
+    </div>
+
+    <script type="module" src="main.js"></script>
+</body>
+</html>
